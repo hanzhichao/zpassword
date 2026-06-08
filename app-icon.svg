@@ -1,0 +1,38 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Dark premium background gradient -->
+    <linearGradient id="bgGrad" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1A30"/>
+      <stop offset="100%" stop-color="#0C0A18"/>
+    </linearGradient>
+    <!-- Subtle top radial highlight for depth -->
+    <radialGradient id="highlight" cx="512" cy="340" r="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Clip to rounded square -->
+    <clipPath id="roundedClip">
+      <rect width="1024" height="1024" rx="230" ry="230"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="230" ry="230" fill="url(#bgGrad)"/>
+
+  <!-- Subtle inner highlight -->
+  <rect width="1024" height="1024" rx="230" ry="230" fill="url(#highlight)"/>
+
+  <!-- Z letterform: clean geometric, round end caps, miter inner corners -->
+  <path
+    d="M 200 282 L 824 282 L 200 742 L 824 742"
+    stroke="white"
+    stroke-width="96"
+    stroke-linecap="round"
+    stroke-linejoin="miter"
+    stroke-miterlimit="10"
+    fill="none"
+  />
+
+  <!-- Subtle accent dot at bottom-right terminal (makes it feel like a key/pin) -->
+  <circle cx="824" cy="742" r="12" fill="white" opacity="0.0"/>
+</svg>
